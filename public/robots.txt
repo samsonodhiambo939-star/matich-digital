@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /_next/
+
+# Host
+Host: https://matich-digital.pages.dev
+
+# Sitemaps
+Sitemap: https://matich-digital.pages.dev/sitemap.xml
